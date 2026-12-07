@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#131019">
   <meta name="description" content="Призрак для Telegram Business. Настрой автоответы, узнавай об изменениях сообщений и расшифровывай голосовые.">
+  <link rel="icon" href="https://pay.menvswild.ru/brand/ghost.png" type="image/png">
   <link rel="canonical" href="https://menvswild.ru/">
   <title>Призрак для Telegram Business | WraithControl</title>
   <style>
@@ -86,9 +87,10 @@
     .comparison { align-self: center; }
     .comparison table { width: 100%; margin-bottom: 16px; border-collapse: collapse; text-align: left; }
     .comparison caption { padding-bottom: 9px; text-align: left; font-weight: 650; }
-    .comparison th, .comparison td { width: 50%; padding: 6px 9px; border-bottom: 1px solid #51445d; }
+    .comparison th, .comparison td { padding: 8px 9px; border-bottom: 1px solid #51445d; }
     .comparison th { color: var(--soft); font-size: 13px; font-weight: 600; }
-    .comparison td { color: var(--accent); font-weight: 750; font-size: 21px; }
+    .comparison td { color: var(--accent); font-weight: 750; font-size: 15px; }
+    .comparison tbody th { color: var(--white); line-height: 1.35; overflow-wrap: anywhere; }
     .comparison th:first-child, .comparison td:first-child { padding-left: 0; }
     .connect { padding-top: clamp(55px, 8vw, 105px); }
     .connect h2 { margin-bottom: 25px; }
@@ -130,6 +132,7 @@
       .footer .bar { gap: 5px 12px; }
     }
     @media (max-width: 490px) {
+      .comparison th, .comparison td { padding-inline: 5px; font-size: 13px; }
       .steps { grid-template-columns: 1fr; gap: 12px; }
       .steps li { display: grid; grid-template-columns: 29px 1fr; gap: 2px 7px; }
       .steps li::before { grid-row: span 2; margin: 2px 0 0; }
@@ -228,12 +231,21 @@
         </div>
         <div class="comparison">
           <table>
-            <caption>Расшифровок голосовых в день</caption>
-            <thead><tr><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
-            <tbody><tr><td>2</td><td>10</td></tr></tbody>
+            <caption>Сравнение Free и Pro</caption>
+            <thead><tr><th scope="col">Возможность</th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Расшифровка голосовых и кружков</th><td>2/день</td><td>20/день</td></tr>
+              <tr><th scope="row">Конвертация в голосовые</th><td>3/день</td><td>20/день</td></tr>
+              <tr><th scope="row">Уведомления о правках и удалениях</th><td>10/день</td><td>Без лимита</td></tr>
+              <tr><th scope="row">Огоньки общения</th><td>1 чат</td><td>Без лимита</td></tr>
+              <tr><th scope="row">Скачивание музыки</th><td>5/день</td><td>20/день</td></tr>
+              <tr><th scope="row">Скачивание видео</th><td>5/день</td><td>20/день</td></tr>
+            </tbody>
           </table>
-          <p class="status">Веб-продажи пока закрыты.</p>
-          <a class="text-link" href="/offer/">Условия подписки</a>
+          <div class="actions">
+            <a class="button" href="https://pay.menvswild.ru/">Страница оплаты</a>
+            <a class="text-link" href="/offer/">Условия подписки</a>
+          </div>
         </div>
       </section>
 
